@@ -1,0 +1,100 @@
+2026-12-29 22:03:27 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/
+2026-12-29 22:03:27 GET 304 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/static/js/dashboard.js
+2026-12-29 22:03:27 GET 304 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/static/css/style.css
+2026-12-29 22:03:27 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:03:27 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:03:28 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/
+2026-12-29 22:03:28 GET 304 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/static/css/style.css
+2026-12-29 22:03:28 GET 304 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/static/js/dashboard.js
+2026-12-29 22:03:28 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:03:29 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:03:42 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:03:42 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:03:44 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:03:44 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:03:44 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:03:44 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:03:51 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/
+2026-12-29 22:03:51 GET 304 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/static/css/style.css
+2026-12-29 22:03:51 GET 304 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/static/js/dashboard.js
+2026-12-29 22:03:51 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:03:52 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:04:06 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:04:07 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:04:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:04:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:04:17 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/health
+2026-12-29 22:04:22 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:04:22 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:04:26 POST 400 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/pubsub
+2026-12-29 22:04:37 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:04:37 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:04:52 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:04:52 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:05:07 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:05:07 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:05:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:05:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:05:22 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:05:22 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:05:58 POST 204 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/pubsub
+2026-12-29 22:05:58 [FIRESTORE] Repositório inicializado.
+2026-12-29 22:05:58 [PUBSUB PUSH] Mensagem: 24034837543858673 | Status: INVALIDO
+2026-12-29 22:05:59 [DLQ/PUBSUB] Evento encaminhado. DLQ Message ID: 24031616901354232
+2026-12-29 22:05:59 [DLQ/FIRESTORE] Evento inválido armazenado: teste-pubsub-0143
+2026-12-29 22:05:59 [DLQ/FIRESTORE] Evento registrado: 24034837543858673
+2026-12-29 22:05:59 [PUBSUB PUSH] Evento inválido encaminhado para DLQ.
+2026-12-29 22:06:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:06:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:06:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:06:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:07:03 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:07:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:07:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:07:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:07:09 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:07:16 [2026-12-29 22:07:16 +0000] [1] [INFO] Handling signal: term
+2026-12-29 22:07:16 [2026-12-29 22:07:16 +0000] [2] [INFO] Worker exiting (pid: 2)
+2026-12-29 22:07:16 [2026-12-29 22:07:16 +0000] [1] [INFO] Shutting down: Master
+2026-12-29 22:07:37 POST 204 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/pubsub
+2026-12-29 22:07:37 [FIRESTORE] Repositório inicializado.
+2026-12-29 22:07:37 [FIRESTORE] Leitura salva: 30237f26-429c-4d10-a559-05ea609f4890
+2026-12-29 22:07:37 [PUBSUB PUSH] Mensagem: 24037567566271474 | Status: PROCESSADO
+2026-12-29 22:07:37 [PUBSUB PUSH] Evento processado com sucesso.
+2026-12-29 22:07:39 POST 204 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/pubsub
+2026-12-29 22:07:39 [FIRESTORE] Repositório inicializado.
+2026-12-29 22:07:39 [FIRESTORE] Leitura salva: 3da5388e-a82d-4371-9ab8-b18c06c2ca48
+2026-12-29 22:07:39 [PUBSUB PUSH] Mensagem: 24037441437047996 | Status: PROCESSADO
+2026-12-29 22:07:39 [PUBSUB PUSH] Evento processado com sucesso.
+2026-12-29 22:07:40 POST 204 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/pubsub
+2026-12-29 22:07:40 [FIRESTORE] Repositório inicializado.
+2026-12-29 22:07:40 [IDEMPOTENCIA] Evento já existe: 3da5388e-a82d-4371-9ab8-b18c06c2ca48
+2026-12-29 22:07:40 [PUBSUB PUSH] Mensagem: 24037529972040020 | Status: DUPLICADO
+2026-12-29 22:07:40 [IDEMPOTENCIA] Evento duplicado ignorado.
+2026-12-29 22:07:41 POST 204 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/pubsub
+2026-12-29 22:07:41 [FIRESTORE] Repositório inicializado.
+2026-12-29 22:07:41 [FIRESTORE] Leitura salva: bd00f497-a56d-4156-a82d-13ac54fda50b
+2026-12-29 22:07:41 [PUBSUB PUSH] Mensagem: 24037513434650165 | Status: PROCESSADO
+2026-12-29 22:07:41 [PUBSUB PUSH] Evento processado com sucesso.
+2026-12-29 22:07:41 POST 204 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/pubsub
+2026-12-29 22:07:41 [FIRESTORE] Repositório inicializado.
+2026-12-29 22:07:41 [PUBSUB PUSH] Mensagem: 24037856585469150 | Status: INVALIDO
+2026-12-29 22:07:41 [DLQ/PUBSUB] Evento encaminhado. DLQ Message ID: 24026280499696645
+2026-12-29 22:07:41 [DLQ/FIRESTORE] Evento inválido armazenado: fc691e7d-c7e3-462f-b907-1ec109a40c7f
+2026-12-29 22:07:41 [DLQ/FIRESTORE] Evento registrado: 24037856585469150
+2026-12-29 22:07:41 [PUBSUB PUSH] Evento inválido encaminhado para DLQ.
+2026-12-29 22:07:43 POST 204 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/pubsub
+2026-12-29 22:07:43 [FIRESTORE] Repositório inicializado.
+2026-12-29 22:07:43 [IDEMPOTENCIA] Evento já existe: bd00f497-a56d-4156-a82d-13ac54fda50b
+2026-12-29 22:07:43 [PUBSUB PUSH] Mensagem: 24037588872499074 | Status: DUPLICADO
+2026-12-29 22:07:43 [IDEMPOTENCIA] Evento duplicado ignorado.
+2026-12-29 22:08:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:08:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:08:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:08:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:08:46 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:09:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:09:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
+2026-12-29 22:09:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:09:08 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/leituras
+2026-12-29 22:09:09 GET 200 https://iot-smart-monitor-353362123670.southamerica-east1.run.app/api/resumo
