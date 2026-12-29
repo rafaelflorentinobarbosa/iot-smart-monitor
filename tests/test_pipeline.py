@@ -73,3 +73,7 @@ def test_processar_evento_invalido_nao_salva():
 
     assert resultado["status"] == "INVALIDO"
     mock_salvar.assert_not_called()
+
+
+def test_falha_controlada_ci():
+    assert 1 == 2, "Falha proposital para testar o GitHub Actions"
