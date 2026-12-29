@@ -1,0 +1,8 @@
+HTTP/2 200 
+content-type: application/json
+x-cloud-trace-context: f314a520456d14ff69093afe2c9297fb;o=1
+date: Tue, 29 Dec 2026 22:13:19 GMT
+server: Google Frontend
+content-length: 70
+
+{"aluno_id":"aluno-0143","projeto":"IoT Smart Monitor","status":"ok"}
