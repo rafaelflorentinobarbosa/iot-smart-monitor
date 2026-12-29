@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Smart Monitor</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>IoT Smart Monitor</h1>
+            <p>Plataforma de monitoramento inteligente de sensores IoT</p>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            Sistema conectado
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Painel de monitoramento</h2>
+            <p>Acompanhe as condições ambientais em tempo real.</p>
+        </section>
+
+        <section class="cards">
+
+            <article class="card">
+                <h3>Eventos processados</h3>
+                <p id="total-processados" class="metric">--</p>
+                <span>Leituras válidas</span>
+            </article>
+
+            <article class="card">
+                <h3>Eventos inválidos</h3>
+                <p id="total-invalidos" class="metric">--</p>
+                <span>Eventos isolados na DLQ</span>
+            </article>
+
+            <article class="card">
+                <h3>Temperatura média</h3>
+                <p id="temperatura-media" class="metric">-- °C</p>
+                <span>Últimas leituras</span>
+            </article>
+
+            <article class="card">
+                <h3>Umidade média</h3>
+                <p id="umidade-media" class="metric">-- %</p>
+                <span>Últimas leituras</span>
+            </article>
+
+        </section>
+
+        <section class="charts">
+
+            <article class="chart-card">
+                <h3>Temperatura (°C)</h3>
+                <canvas id="graficoTemperatura"></canvas>
+            </article>
+
+            <article class="chart-card">
+                <h3>Umidade (%)</h3>
+                <canvas id="graficoUmidade"></canvas>
+            </article>
+
+            <article class="chart-card">
+                <h3>Luminosidade</h3>
+                <canvas id="graficoLuminosidade"></canvas>
+            </article>
+
+        </section>
+
+        <section class="table-section">
+            <h3>Últimas leituras dos sensores</h3>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dispositivo</th>
+                            <th>Temperatura</th>
+                            <th>Umidade</th>
+                            <th>Luminosidade</th>
+                            <th>Data/Hora</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabela-leituras">
+                        <tr>
+                            <td colspan="5">Carregando dados...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>IoT Smart Monitor | Projeto de Computação em Nuvem</p>
+        <p>Identificação: aluno-0143</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+</body>
+</html>

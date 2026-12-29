@@ -1,0 +1,14 @@
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: iot-smart-monitor:0143-v1
+    container_name: iot-smart-monitor
+    ports:
+      - "8080:8080"
+    environment:
+      GOOGLE_CLOUD_PROJECT: pipeline-iot-519114
+      PORT: "8080"
+    restart: unless-stopped

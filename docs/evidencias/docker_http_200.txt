@@ -1,0 +1,25 @@
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying [::1]:8080...
+* Immediate connect fail for ::1: Cannot assign requested address
+*   Trying 127.0.0.1:8080...
+* Connected to localhost (127.0.0.1) port 8080
+> GET /health HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+< HTTP/1.1 200 OK
+< Server: gunicorn
+< Date: Tue, 29 Dec 2026 20:13:10 GMT
+< Connection: close
+< Content-Type: application/json
+< Content-Length: 70
+< 
+{ [70 bytes data]
+100    70  100    70    0     0  30567      0 --:--:-- --:--:-- --:--:-- 35000
+* Closing connection
+{"aluno_id":"aluno-0143","projeto":"IoT Smart Monitor","status":"ok"}

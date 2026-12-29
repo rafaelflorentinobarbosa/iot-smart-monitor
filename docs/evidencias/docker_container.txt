@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE                       COMMAND                  CREATED         STATUS         PORTS                    NAMES
+6eb823d05274   iot-smart-monitor:0143-v1   "gunicorn --bind 0.0…"   2 minutes ago   Up 2 minutes   0.0.0.0:8080->8080/tcp   iot-smart-monitor
