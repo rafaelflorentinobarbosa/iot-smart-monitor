@@ -1,6 +1,8 @@
 
 # IoT Smart Monitor
 
+![alt text](docs/evidencias/dashboard_cloud_run.jpg)
+
 Projeto de monitoramento inteligente de sensores IoT utilizando Python e Google Cloud.
 
 ## Objetivo
